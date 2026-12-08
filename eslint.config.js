@@ -29,10 +29,17 @@ export default [
       ...react.configs['jsx-runtime'].rules,
       ...reactHooks.configs.recommended.rules,
       'react/jsx-no-target-blank': 'off',
+      // Pas de PropTypes dans cet exercice (déconseillées depuis React 19).
+      'react/prop-types': 'off',
       'react-refresh/only-export-components': [
         'warn',
         { allowConstantExport: true },
       ],
     },
+  },
+  {
+    // Les tests tournent avec Node, pas dans le navigateur.
+    files: ['**/*.test.js'],
+    languageOptions: { globals: globals.node },
   },
 ]

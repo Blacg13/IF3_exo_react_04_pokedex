@@ -1,0 +1,20 @@
+/* Couleur de chaque type (badges, boutons de filtre, barres de stats).
+   Texte foncé par défaut ; texte clair là où le contraste l'exige (AA). */
+.type-normal   { --type-color: #a4acaf; }
+.type-fire     { --type-color: #fd7d24; }
+.type-water    { --type-color: #4592c4; }
+.type-grass    { --type-color: #9bcc50; }
+.type-electric { --type-color: #eed535; }
+.type-ice      { --type-color: #51c4e7; }
+.type-fighting { --type-color: #d56723; }
+.type-poison   { --type-color: #b97fc9; }
+.type-ground   { --type-color: #ada205; }
+.type-flying   { --type-color: #3dc7ef; }
+.type-psychic  { --type-color: #f366b9; }
+.type-bug      { --type-color: #729f3f; }
+.type-rock     { --type-color: #a38c21; }
+.type-dragon   { --type-color: #53a4cf; }
+.type-steel    { --type-color: #9eb7b8; }
+.type-fairy    { --type-color: #fdb9e9; }
+.type-ghost    { --type-color: #7b62a3; --type-text: #ffffff; }
+.type-dark     { --type-color: #707070; --type-text: #ffffff; }
