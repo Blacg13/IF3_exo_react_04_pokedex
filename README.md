@@ -2,7 +2,7 @@
 
 Exercice React (cours IF3) : afficher la liste des Pokémon et les filtrer par type.
 
-**Démo : https://blacg13.github.io/if3_exo_react_04_pokedex/**
+**Démo : [https://blacg13.github.io/if3_exo_react_04_pokedex/](https://blacg13.github.io/IF3_exo_react_04_pokedex/)**
 
 ![Aperçu sur ordinateur](docs/apercu-ordinateur.png)
 
