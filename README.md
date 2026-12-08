@@ -15,9 +15,6 @@ Exercice React (cours IF3) : afficher la liste des Pokémon et les filtrer par t
 - Types et statistiques affichés en français.
 - Mise en page adaptée au mobile, navigable au clavier, contrastes suffisants.
 
-<img width="1280" height="900" alt="apercu-ordinateur" src="https://github.com/user-attachments/assets/e3079d8d-0891-4cfc-9efe-587b9dcf61a4" />
-<img width="780" height="1688" alt="apercu-mobile" src="https://github.com/user-attachments/assets/e9f2d7f2-6a44-4784-8c83-9c93b37cf1e0" />
-
 
 ## Lancer le projet
 
